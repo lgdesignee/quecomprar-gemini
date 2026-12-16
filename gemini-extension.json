@@ -1,0 +1,11 @@
+{
+  "name": "quecomprar",
+  "version": "1.5.1",
+  "description": "Spain only: current offers, validity dates and nearest stores from the flyers (folletos) of Spanish supermarkets, discount stores and electronics chains.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "quecomprar": {
+      "httpUrl": "https://quecomprar.org/mcp"
+    }
+  }
+}
